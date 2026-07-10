@@ -5,12 +5,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
   <title>Academica</title>
 </head>
 
 <body>
-  <section class="hero">
+  <section class="hero" id="home">
 
 
     <nav class="navbar">
@@ -27,7 +27,12 @@
         <li>Contact</li>
       </ul>
 
-      <button class="btn-btn-primary">Get Started</button>
+      <div class="nav-actions">
+        <button class="btn btn-primary get-started-btn">Get Started</button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Open Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
     </nav>
 
     <div class="content">
@@ -65,7 +70,7 @@
       </div>
     </div>
 
-    <div class="features">
+    <div class="features" id="features">
       <span>Certified Programs</span>
       <span>•</span>
       <span>Lifetime Access</span>
@@ -77,7 +82,7 @@
   </section>
 
 
-  <section class="featured">
+  <section class="featured" id="courses">
   <div class="section-head">
     <h2>Featured Courses</h2>
     <hr class="divider">
@@ -88,7 +93,7 @@
   <section class="course-grid">
     <article class="course-card">
       <div class="card-image">
-        <img src="course-1.webp" alt="">
+        <img src="images/course-1.webp" alt="">
       </div>
 
       <div class="card-content">
@@ -102,7 +107,7 @@
           quaerat a.</p>
 
         <div class="author">
-          <img src="user.webp" alt="">
+          <img src="images/user.webp" alt="">
           <div>
             <strong>Angela Ortega</strong><br>
             <small>Marketing Specialist</small>
@@ -121,7 +126,7 @@
 
     <article class="course-card">
       <div class="card-image">
-        <img src="course-2.webp" alt="">
+        <img src="images/course-2.webp" alt="">
       </div>
 
       <div class="card-content">
@@ -135,7 +140,7 @@
           quaerat a.</p>
 
         <div class="author">
-          <img src="user.webp" alt="">
+          <img src="images/user.webp" alt="">
           <div>
             <strong>Angela Ortega</strong><br>
             <small>Marketing Specialist</small>
@@ -154,7 +159,7 @@
 
     <article class="course-card">
       <div class="card-image">
-        <img src="course-3.webp" alt="">
+        <img src="images/course-3.webp" alt="">
       </div>
 
       <div class="card-content">
@@ -168,7 +173,7 @@
           quaerat a.</p>
 
         <div class="author">
-          <img src="user.webp" alt="">
+          <img src="images/user.webp" alt="">
           <div>
             <strong>Angela Ortega</strong><br>
             <small>Marketing Specialist</small>
@@ -187,7 +192,7 @@
 
     <article class="course-card">
       <div class="card-image">
-        <img src="course-4.webp" alt="">
+        <img src="images/course-4.webp" alt="">
       </div>
 
       <div class="card-content">
@@ -201,7 +206,7 @@
           quaerat a.</p>
 
         <div class="author">
-          <img src="user.webp" alt="">
+          <img src="images/user.webp" alt="">
           <div>
             <strong>Angela Ortega</strong><br>
             <small>Marketing Specialist</small>
@@ -220,7 +225,7 @@
 
     <article class="course-card">
       <div class="card-image">
-        <img src="course-5.webp" alt="">
+        <img src="images/course-5.webp" alt="">
       </div>
 
       <div class="card-content">
@@ -234,7 +239,7 @@
           quaerat a.</p>
 
         <div class="author">
-          <img src="user.webp" alt="">
+          <img src="images/user.webp" alt="">
           <div>
             <strong>Angela Ortega</strong><br>
             <small>Marketing Specialist</small>
@@ -253,7 +258,7 @@
 
     <article class="course-card">
       <div class="card-image">
-        <img src="course-6.webp" alt="">
+        <img src="images/course-6.webp" alt="">
       </div>
 
       <div class="card-content">
@@ -267,7 +272,7 @@
           quaerat a.</p>
 
         <div class="author">
-          <img src="user.webp" alt="">
+          <img src="images/user.webp" alt="">
           <div>
             <strong>Angela Ortega</strong><br>
             <small>Marketing Specialist</small>
@@ -286,7 +291,7 @@
   </section>
   <p class="explore">Explore All Courses</p>
 
-  <section class="categories">
+  <section class="categories" id="categories">
   <div class="section-head">
     <h2>Courses Categories</h2>
     <hr class="divider">
@@ -529,7 +534,7 @@
     </div>
   </section>
 
-  <section class="instructor">
+  <section class="instructor" id="instructors">
     <div class="section-head">
       <h2>Featured Instructors</h2>
       <hr class="divider">
@@ -540,7 +545,7 @@
         <div class="instructor-card">
 
           <div class="instructor-image">
-            <img src="teacher-1.webp" alt="Teacher Image">
+            <img src="images/teacher-1.webp" alt="Teacher Image">
           </div>
 
           <div class="instructor-content">
@@ -598,7 +603,7 @@
         <div class="instructor-card">
 
           <div class="instructor-image">
-            <img src="teacher-2.webp" alt="Teacher Image">
+            <img src="images/teacher-2.webp" alt="Teacher Image">
           </div>
 
           <div class="instructor-content">
@@ -656,7 +661,7 @@
         <div class="instructor-card">
 
           <div class="instructor-image">
-            <img src="teacher-3.webp" alt="Teacher Image">
+            <img src="images/teacher-3.webp" alt="Teacher Image">
           </div>
 
           <div class="instructor-content">
@@ -714,7 +719,7 @@
         <div class="instructor-card">
 
           <div class="instructor-image">
-            <img src="teacher-4.webp" alt="Teacher Image">
+            <img src="images/teacher-4.webp" alt="Teacher Image">
           </div>
 
           <div class="instructor-content">
@@ -767,7 +772,7 @@
       </div>
   </section>
 
-  <section class="testimonials-section">
+  <section class="testimonials-section" id="testimonials">
 
     <div class="testimonials-container">
 
@@ -808,10 +813,10 @@
           </div>
 
           <div class="testimonials-users">
-            <img src="teacher-1.webp" alt="">
-            <img src="teacher-2.webp" alt="">
-            <img src="teacher-3.webp" alt="">
-            <img src="teacher-4.webp" alt="">
+            <img src="images/teacher-1.webp" alt="">
+            <img src="images/teacher-2.webp" alt="">
+            <img src="images/teacher-3.webp" alt="">
+            <img src="images/teacher-4.webp" alt="">
           </div>
 
         </div>
@@ -900,7 +905,7 @@
 
           <div class="testimonials-user-info">
 
-            <img src="user-5.jpg" alt="">
+             <img src="images/user.webp" alt="">
 
             <div>
               <h4 class="testimonials-author">
@@ -931,7 +936,7 @@
 
           <div class="testimonials-user-info">
 
-            <img src="user-6.jpg" alt="">
+             <img src="images/user.webp" alt="">
 
             <div>
               <h4 class="testimonials-author">
@@ -962,7 +967,7 @@
 
           <div class="testimonials-user-info">
 
-            <img src="user-7.jpg" alt="">
+             <img src="images/user.webp" alt="">
 
             <div>
               <h4 class="testimonials-author">
@@ -984,7 +989,7 @@
   </section>
 
   <section class="last">
-    <img src="last.webp" alt="">
+    <img src="images/last.webp" alt="">
     <div id="align">
       <p id="cap">Start Learning Today</p> <br>
       <h2>Transform Your Future with <br> Expert-Led Online Courses</h2>
@@ -1007,8 +1012,169 @@
     </div>
   </section>
 
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-panel">
+      <button class="close-btn" id="close-btn" aria-label="Close Menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <nav class="mobile-menu-links">
+        <a href="#home">Home</a>
+        <a href="#features">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#instructors">Instructors</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Video Modal -->
+  <div class="video-modal" id="video-modal">
+    <div class="video-modal-content">
+      <button class="video-close-btn" id="video-close-btn">&times;</button>
+      <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/EngW7tLk6R8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Menu Toggle
+    const hamburgerBtn = document.getElementById('hamburger-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const closeBtn = document.getElementById('close-btn');
+
+    if (hamburgerBtn && mobileMenu) {
+      hamburgerBtn.addEventListener('click', () => {
+        mobileMenu.classList.add('active');
+      });
+    }
+
+    if (closeBtn && mobileMenu) {
+      closeBtn.addEventListener('click', () => {
+        mobileMenu.classList.remove('active');
+      });
+    }
+
+    if (mobileMenu) {
+      mobileMenu.addEventListener('click', (e) => {
+        if (e.target === mobileMenu) {
+          mobileMenu.classList.remove('active');
+        }
+      });
+
+      const mobileLinks = mobileMenu.querySelectorAll('a');
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.remove('active');
+        });
+      });
+    }
+
+    // Video Modal Player
+    const watchDemo = document.querySelector('.watch');
+    const videoModal = document.getElementById('video-modal');
+    const videoCloseBtn = document.getElementById('video-close-btn');
+    const videoIframe = videoModal ? videoModal.querySelector('iframe') : null;
+    let videoSrc = videoIframe ? videoIframe.src : '';
+
+    if (watchDemo && videoModal) {
+      watchDemo.style.cursor = 'pointer';
+      watchDemo.addEventListener('click', () => {
+        if (videoIframe) videoIframe.src = videoSrc + "?autoplay=1";
+        videoModal.classList.add('active');
+      });
+    }
+
+    if (videoCloseBtn && videoModal) {
+      videoCloseBtn.addEventListener('click', () => {
+        videoModal.classList.remove('active');
+        if (videoIframe) videoIframe.src = '';
+      });
+    }
+
+    if (videoModal) {
+      videoModal.addEventListener('click', (e) => {
+        if (e.target === videoModal) {
+          videoModal.classList.remove('active');
+          if (videoIframe) videoIframe.src = '';
+        }
+      });
+    }
+
+    // Desktop Nav Link Scroll
+    const navLinks = document.querySelectorAll('.nav-links li');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+        
+        const name = link.textContent.trim().toLowerCase();
+        let targetId = name;
+        if (name === 'about') targetId = 'features';
+        if (name === 'contact') targetId = 'contact';
+        if (name === 'more pages' || name === 'dropdown') return;
+        
+        const target = document.getElementById(targetId);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    // Brand click back to top
+    const brand = document.querySelector('.brand');
+    if (brand) {
+      brand.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        navLinks.forEach(l => l.classList.remove('active'));
+        if (navLinks.length > 0) navLinks[0].classList.add('active');
+      });
+    }
+
+    // Dynamic Toast Alert
+    const toast = document.createElement('div');
+    toast.style.cssText = `
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--green);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 30px;
+      font-weight: bold;
+      z-index: 10000;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      pointer-events: none;
+    `;
+    document.body.appendChild(toast);
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.style.transform = 'translateX(-50%) translateY(0)';
+      setTimeout(() => {
+        toast.style.transform = 'translateX(-50%) translateY(100px)';
+      }, 3000);
+    }
+
+    // Connect Join Course clicks
+    const joinButtons = document.querySelectorAll('.course-card button, .enroll-now, .browse-courses');
+    joinButtons.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const card = btn.closest('.course-card');
+        const courseName = card ? card.querySelector('h3').textContent : 'Academica Online Course';
+        showToast(`Successfully registered for: ${courseName}!`);
+      });
+    });
+  </script>
+
   <!-- Footer Start -->
-<footer class="footer">
+<footer class="footer" id="contact">
   <div class="footer-container">
     <div class="footer-col brand-col">
       <h2 class="footer-logo">Academica</h2>
